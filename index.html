@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#hero" class="logo">MyServices</a>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero">
+        <div class="container hero-content">
+            <h1>Your Professional Services</h1>
+            <p>Helping you achieve your goals with expert solutions.</p>
+            <a href="#services" class="btn-primary">See Services</a>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="services fade-up">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="service-cards">
+                <div class="card fade-left">
+                    <h3>Consulting</h3>
+                    <p>Expert guidance to help grow your business and achieve success.</p>
+                </div>
+                <div class="card fade-up">
+                    <h3>Coaching</h3>
+                    <p>Personalized coaching sessions to boost your skills and confidence.</p>
+                </div>
+                <div class="card fade-right">
+                    <h3>Event Planning</h3>
+                    <p>Organizing and managing events seamlessly from start to finish.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials fade-up">
+        <div class="container">
+            <h2>What Our Clients Say</h2>
+            <div class="testimonial-cards">
+                <div class="testimonial-card fade-left">
+                    <p>"Their coaching transformed my business approach completely!"</p>
+                    <h4>- Jane D.</h4>
+                </div>
+                <div class="testimonial-card fade-right">
+                    <p>"Professional, reliable, and truly caring about results."</p>
+                    <h4>- Mark R.</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Booking Section -->
+    <section id="contact" class="contact fade-up">
+        <div class="container">
+            <h2>Book a Consultation</h2>
+            <form id="contactForm">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+            <p id="successMessage" class="success-msg">Message sent successfully!</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 MyServices. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
